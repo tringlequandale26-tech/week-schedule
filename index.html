@@ -1333,6 +1333,7 @@
     const n = new Date();
     viewYear = n.getFullYear();
     viewMonth = n.getMonth();
+    if (currentLevel === 0) focusDayISO = todayISO();
     renderCurrentView();
   });
   zoomOutBtn.addEventListener("click", () => switchView(currentLevel + 1));
